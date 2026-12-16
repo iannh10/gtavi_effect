@@ -34,6 +34,13 @@ source "$VENV/bin/activate" || die "venv not found at $VENV; run: python -m venv
 
 cd "$REPO"
 
+# Wait up to 10 minutes for the network (the Mac may have just woken).
+for i in $(seq 1 40); do
+    curl -sI --max-time 5 https://github.com >/dev/null 2>&1 && break
+    [ "$i" -eq 40 ] && die "no network after 10 minutes"
+    sleep 10
+done
+
 # Pull remote changes first so the working tree is clean before data files are written.
 log "git pull --rebase..."
 git pull --rebase --autostash >> "$LOGFILE" 2>&1 || die "git pull --rebase failed"
