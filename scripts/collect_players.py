@@ -34,9 +34,16 @@ MONTHS = {m: i + 1 for i, m in enumerate("January February March April May June 
 LAST_FROZEN_DAY, LAST_FROZEN_MONTH = "2026-11-15", "2026-10"
 
 
-def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, tries=4):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except OSError as e:  # timeouts, dropped connections, HTTP errors
+            if i == tries - 1:
+                raise
+            print(f"retry {i + 1} for {url}: {e}", file=sys.stderr)
+            time.sleep(20 * (i + 1))
 
 
 def panel_units():
