@@ -1,5 +1,4 @@
 unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
-105600,Terraria,control,adjusted,2026-11-16,10.455992,10.452357,-0.003635,10.309844,10.602141,daily_model
 105600,Terraria,control,adjusted,2026-11-17,10.494673,10.483339,-0.011334,10.346365,10.642981,daily_model
 105600,Terraria,control,adjusted,2026-11-18,10.473707,10.483570,0.009863,10.323411,10.624004,daily_model
 105600,Terraria,control,adjusted,2026-11-19,10.461530,10.487475,0.025945,10.310625,10.612435,daily_model
@@ -26,7 +25,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 105600,Terraria,control,adjusted,2026-12-10,10.775648,10.444321,-0.331327,10.133470,11.417826,october_level_plus_monthly_change
 105600,Terraria,control,adjusted,2026-12-11,10.798494,10.447428,-0.351066,10.156316,11.440671,october_level_plus_monthly_change
 105600,Terraria,control,adjusted,2026-12-12,10.814742,10.471286,-0.343456,10.172564,11.456920,october_level_plus_monthly_change
-105600,Terraria,control,raw,2026-11-16,10.377545,10.382017,0.004472,10.195756,10.559334,daily_model
+105600,Terraria,control,adjusted,2026-12-13,10.776177,10.452274,-0.323903,10.133999,11.418355,october_level_plus_monthly_change
+105600,Terraria,control,adjusted,2026-12-14,10.793662,10.431404,-0.362258,10.151484,11.435840,october_level_plus_monthly_change
+105600,Terraria,control,adjusted,2026-12-15,10.809999,10.459572,-0.350427,10.167821,11.452177,october_level_plus_monthly_change
 105600,Terraria,control,raw,2026-11-17,10.386562,10.401714,0.015152,10.201447,10.571677,daily_model
 105600,Terraria,control,raw,2026-11-18,10.410847,10.361672,-0.049175,10.223645,10.598050,daily_model
 105600,Terraria,control,raw,2026-11-19,10.377732,10.351789,-0.025943,10.190806,10.564659,daily_model
@@ -53,7 +54,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 105600,Terraria,control,raw,2026-12-10,10.934487,10.368353,-0.566134,10.089327,11.779648,october_level_plus_monthly_change
 105600,Terraria,control,raw,2026-12-11,11.036331,10.413763,-0.622568,10.191171,11.881492,october_level_plus_monthly_change
 105600,Terraria,control,raw,2026-12-12,11.150267,10.572368,-0.577899,10.305106,11.995428,october_level_plus_monthly_change
-107410,Arma 3,control,adjusted,2026-11-16,8.950646,8.903223,-0.047423,8.875916,9.025376,daily_model
+105600,Terraria,control,raw,2026-12-13,11.108180,10.540250,-0.567930,10.263019,11.953340,october_level_plus_monthly_change
+105600,Terraria,control,raw,2026-12-14,10.966621,10.357933,-0.608688,10.121460,11.811781,october_level_plus_monthly_change
+105600,Terraria,control,raw,2026-12-15,10.955450,10.375458,-0.579992,10.110289,11.800611,october_level_plus_monthly_change
 107410,Arma 3,control,adjusted,2026-11-17,8.952672,8.897791,-0.054881,8.878847,9.026498,daily_model
 107410,Arma 3,control,adjusted,2026-11-18,8.937302,8.908763,-0.028539,8.864648,9.009955,daily_model
 107410,Arma 3,control,adjusted,2026-11-19,8.935950,8.883749,-0.052201,8.861473,9.010428,daily_model
@@ -80,7 +83,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 107410,Arma 3,control,adjusted,2026-12-10,8.897711,8.873636,-0.024075,8.661326,9.134095,october_level_plus_monthly_change
 107410,Arma 3,control,adjusted,2026-12-11,9.075624,9.120029,0.044405,8.839239,9.312009,october_level_plus_monthly_change
 107410,Arma 3,control,adjusted,2026-12-12,9.223833,9.256255,0.032422,8.987448,9.460218,october_level_plus_monthly_change
-107410,Arma 3,control,raw,2026-11-16,8.859647,8.822764,-0.036883,8.789232,8.930063,daily_model
+107410,Arma 3,control,adjusted,2026-12-13,9.147116,9.175626,0.028510,8.910731,9.383500,october_level_plus_monthly_change
+107410,Arma 3,control,adjusted,2026-12-14,8.900379,8.852531,-0.047848,8.663994,9.136764,october_level_plus_monthly_change
+107410,Arma 3,control,adjusted,2026-12-15,8.906505,8.879748,-0.026757,8.670120,9.142890,october_level_plus_monthly_change
 107410,Arma 3,control,raw,2026-11-17,8.834046,8.808070,-0.025976,8.762476,8.905615,daily_model
 107410,Arma 3,control,raw,2026-11-18,8.863616,8.778172,-0.085444,8.791083,8.936149,daily_model
 107410,Arma 3,control,raw,2026-11-19,8.840725,8.740977,-0.099748,8.768019,8.913431,daily_model
@@ -107,7 +112,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 107410,Arma 3,control,raw,2026-12-10,8.980530,8.788746,-0.191784,8.751775,9.209286,october_level_plus_monthly_change
 107410,Arma 3,control,raw,2026-12-11,9.228828,9.063926,-0.164902,9.000072,9.457583,october_level_plus_monthly_change
 107410,Arma 3,control,raw,2026-12-12,9.467393,9.328657,-0.138736,9.238638,9.696148,october_level_plus_monthly_change
-1174180,Red Dead Redemption 2,sibling,adjusted,2026-11-16,10.452184,10.491915,0.039731,10.297950,10.606419,daily_model
+107410,Arma 3,control,raw,2026-12-13,9.389273,9.238345,-0.150928,9.160517,9.618028,october_level_plus_monthly_change
+107410,Arma 3,control,raw,2026-12-14,8.998171,8.770594,-0.227577,8.769416,9.226926,october_level_plus_monthly_change
+107410,Arma 3,control,raw,2026-12-15,8.977356,8.787220,-0.190136,8.748601,9.206112,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-11-17,10.474360,10.521138,0.046778,10.317424,10.631296,daily_model
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-11-18,10.477057,10.562650,0.085593,10.315182,10.638933,daily_model
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-11-19,10.446810,10.735704,0.288894,10.283566,10.610054,daily_model
@@ -134,7 +141,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-10,10.643477,11.240563,0.597086,9.606831,11.680122,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-11,10.627627,11.194072,0.566445,9.590982,11.664273,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-12,10.696730,11.234917,0.538187,9.660085,11.733376,october_level_plus_monthly_change
-1174180,Red Dead Redemption 2,sibling,raw,2026-11-16,10.353288,10.400924,0.047636,10.166699,10.539877,daily_model
+1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-13,10.746846,11.253258,0.506412,9.710201,11.783492,october_level_plus_monthly_change
+1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-14,10.668401,11.125081,0.456680,9.631755,11.705047,october_level_plus_monthly_change
+1174180,Red Dead Redemption 2,sibling,adjusted,2026-12-15,10.679591,11.090232,0.410641,9.642946,11.716237,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,raw,2026-11-17,10.347949,10.420583,0.072634,10.157104,10.538794,daily_model
 1174180,Red Dead Redemption 2,sibling,raw,2026-11-18,10.394733,10.421835,0.027102,10.198234,10.591232,daily_model
 1174180,Red Dead Redemption 2,sibling,raw,2026-11-19,10.342871,10.581318,0.238447,10.146503,10.539239,daily_model
@@ -161,7 +170,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 1174180,Red Dead Redemption 2,sibling,raw,2026-12-10,10.997441,11.143498,0.146057,10.076969,11.917913,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,raw,2026-12-11,11.061859,11.139482,0.077623,10.141387,11.982331,october_level_plus_monthly_change
 1174180,Red Dead Redemption 2,sibling,raw,2026-12-12,11.229552,11.316400,0.086848,10.309080,12.150024,october_level_plus_monthly_change
-218620,PAYDAY 2,control,adjusted,2026-11-16,9.784102,9.693559,-0.090543,9.307476,10.260728,daily_model
+1174180,Red Dead Redemption 2,sibling,raw,2026-12-13,11.274003,11.320578,0.046575,10.353531,12.194475,october_level_plus_monthly_change
+1174180,Red Dead Redemption 2,sibling,raw,2026-12-14,11.037485,11.029796,-0.007689,10.117013,11.957958,october_level_plus_monthly_change
+1174180,Red Dead Redemption 2,sibling,raw,2026-12-15,11.022076,10.985869,-0.036207,10.101604,11.942548,october_level_plus_monthly_change
 218620,PAYDAY 2,control,adjusted,2026-11-17,9.711499,9.686290,-0.025209,9.234577,10.188421,daily_model
 218620,PAYDAY 2,control,adjusted,2026-11-18,9.760432,9.657971,-0.102461,9.283797,10.237068,daily_model
 218620,PAYDAY 2,control,adjusted,2026-11-19,9.521061,9.693938,0.172877,9.034590,10.007533,daily_model
@@ -188,7 +199,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 218620,PAYDAY 2,control,adjusted,2026-12-10,10.232087,9.699097,-0.532990,9.053445,11.410730,october_level_plus_monthly_change
 218620,PAYDAY 2,control,adjusted,2026-12-11,10.196591,9.632718,-0.563873,9.017948,11.375233,october_level_plus_monthly_change
 218620,PAYDAY 2,control,adjusted,2026-12-12,10.073750,9.533991,-0.539759,8.895108,11.252392,october_level_plus_monthly_change
-218620,PAYDAY 2,control,raw,2026-11-16,9.719925,9.642318,-0.077607,9.233520,10.206330,daily_model
+218620,PAYDAY 2,control,adjusted,2026-12-13,9.996142,9.515505,-0.480637,8.817500,11.174784,october_level_plus_monthly_change
+218620,PAYDAY 2,control,adjusted,2026-12-14,10.269822,9.722434,-0.547388,9.091180,11.448465,october_level_plus_monthly_change
+218620,PAYDAY 2,control,adjusted,2026-12-15,10.274511,9.804672,-0.469839,9.095868,11.453153,october_level_plus_monthly_change
 218620,PAYDAY 2,control,raw,2026-11-17,9.623840,9.625888,0.002048,9.137447,10.110233,daily_model
 218620,PAYDAY 2,control,raw,2026-11-18,9.714141,9.558882,-0.155259,9.228039,10.200244,daily_model
 218620,PAYDAY 2,control,raw,2026-11-19,9.466454,9.579280,0.112826,8.969277,9.963632,daily_model
@@ -215,7 +228,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 218620,PAYDAY 2,control,raw,2026-12-10,10.188989,9.641473,-0.547516,8.840077,11.537901,october_level_plus_monthly_change
 218620,PAYDAY 2,control,raw,2026-12-11,10.235733,9.621257,-0.614476,8.886821,11.584645,october_level_plus_monthly_change
 218620,PAYDAY 2,control,raw,2026-12-12,10.218306,9.664088,-0.554218,8.869394,11.567218,october_level_plus_monthly_change
-221100,DayZ,control,adjusted,2026-11-16,10.864162,10.819111,-0.045051,10.609511,11.118813,daily_model
+218620,PAYDAY 2,control,raw,2026-12-13,10.139345,9.632466,-0.506879,8.790433,11.488257,october_level_plus_monthly_change
+218620,PAYDAY 2,control,raw,2026-12-14,10.239748,9.665294,-0.574454,8.890836,11.588660,october_level_plus_monthly_change
+218620,PAYDAY 2,control,raw,2026-12-15,10.217576,9.733885,-0.483691,8.868664,11.566488,october_level_plus_monthly_change
 221100,DayZ,control,adjusted,2026-11-17,10.856336,10.815976,-0.040360,10.601774,11.110897,daily_model
 221100,DayZ,control,adjusted,2026-11-18,10.796462,10.775756,-0.020706,10.541900,11.051023,daily_model
 221100,DayZ,control,adjusted,2026-11-19,10.742939,10.750803,0.007864,10.488397,10.997481,daily_model
@@ -242,7 +257,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 221100,DayZ,control,adjusted,2026-12-10,10.699430,10.700380,0.000950,9.666317,11.732543,october_level_plus_monthly_change
 221100,DayZ,control,adjusted,2026-12-11,10.697576,10.735768,0.038192,9.664463,11.730689,october_level_plus_monthly_change
 221100,DayZ,control,adjusted,2026-12-12,10.719631,10.753281,0.033650,9.686518,11.752744,october_level_plus_monthly_change
-221100,DayZ,control,raw,2026-11-16,10.759561,10.724918,-0.034643,10.551494,10.967628,daily_model
+221100,DayZ,control,adjusted,2026-12-13,10.788999,10.830785,0.041786,9.755886,11.822112,october_level_plus_monthly_change
+221100,DayZ,control,adjusted,2026-12-14,10.786053,10.828328,0.042275,9.752940,11.819166,october_level_plus_monthly_change
+221100,DayZ,control,adjusted,2026-12-15,10.760556,10.791792,0.031236,9.727443,11.793668,october_level_plus_monthly_change
 221100,DayZ,control,raw,2026-11-17,10.724654,10.712393,-0.012261,10.516248,10.933060,daily_model
 221100,DayZ,control,raw,2026-11-18,10.712193,10.634147,-0.078046,10.503719,10.920667,daily_model
 221100,DayZ,control,raw,2026-11-19,10.640029,10.597010,-0.043019,10.431381,10.848677,daily_model
@@ -269,7 +286,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 221100,DayZ,control,raw,2026-12-10,11.029096,10.606709,-0.422387,10.007279,12.050914,october_level_plus_monthly_change
 221100,DayZ,control,raw,2026-12-11,11.107614,10.682606,-0.425008,10.085796,12.129431,october_level_plus_monthly_change
 221100,DayZ,control,raw,2026-12-12,11.227033,10.835218,-0.391815,10.205216,12.248851,october_level_plus_monthly_change
-227300,Euro Truck Simulator 2,control,adjusted,2026-11-16,10.757560,11.366479,0.608919,10.680370,10.834751,daily_model
+221100,DayZ,control,raw,2026-12-13,11.286882,10.894255,-0.392627,10.265064,12.308700,october_level_plus_monthly_change
+221100,DayZ,control,raw,2026-12-14,11.126027,10.729328,-0.396699,10.104210,12.147845,october_level_plus_monthly_change
+221100,DayZ,control,raw,2026-12-15,11.075347,10.685744,-0.389603,10.053529,12.097164,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,adjusted,2026-11-17,11.015440,11.339334,0.323894,10.952883,11.077996,daily_model
 227300,Euro Truck Simulator 2,control,adjusted,2026-11-18,11.035502,11.258686,0.223184,10.975845,11.095159,daily_model
 227300,Euro Truck Simulator 2,control,adjusted,2026-11-19,11.566980,11.185977,-0.381003,11.511857,11.622103,daily_model
@@ -296,7 +315,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 227300,Euro Truck Simulator 2,control,adjusted,2026-12-10,10.875176,10.684711,-0.190465,10.276597,11.473755,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,adjusted,2026-12-11,10.860429,10.699007,-0.161422,10.261850,11.459008,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,adjusted,2026-12-12,10.855811,10.675993,-0.179818,10.257233,11.454390,october_level_plus_monthly_change
-227300,Euro Truck Simulator 2,control,raw,2026-11-16,10.651407,11.234401,0.582994,10.554950,10.747864,daily_model
+227300,Euro Truck Simulator 2,control,adjusted,2026-12-13,10.937201,10.767481,-0.169720,10.338622,11.535780,october_level_plus_monthly_change
+227300,Euro Truck Simulator 2,control,adjusted,2026-12-14,10.819695,10.690329,-0.129366,10.221116,11.418274,october_level_plus_monthly_change
+227300,Euro Truck Simulator 2,control,adjusted,2026-12-15,10.836414,10.656215,-0.180199,10.237835,11.434993,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,raw,2026-11-17,10.867444,11.199201,0.331757,10.776198,10.958690,daily_model
 227300,Euro Truck Simulator 2,control,raw,2026-11-18,10.930479,11.082773,0.152294,10.840823,11.020134,daily_model
 227300,Euro Truck Simulator 2,control,raw,2026-11-19,11.410815,11.000532,-0.410283,11.324767,11.496864,daily_model
@@ -323,7 +344,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 227300,Euro Truck Simulator 2,control,raw,2026-12-10,11.040130,10.584436,-0.455694,10.464319,11.615941,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,raw,2026-12-11,11.106471,10.640412,-0.466059,10.530660,11.682281,october_level_plus_monthly_change
 227300,Euro Truck Simulator 2,control,raw,2026-12-12,11.200699,10.754749,-0.445950,10.624889,11.776510,october_level_plus_monthly_change
-230410,Warframe,control,adjusted,2026-11-16,11.325670,11.278140,-0.047530,11.027231,11.624108,daily_model
+227300,Euro Truck Simulator 2,control,raw,2026-12-13,11.271902,10.826992,-0.444910,10.696091,11.847713,october_level_plus_monthly_change
+227300,Euro Truck Simulator 2,control,raw,2026-12-14,11.002852,10.591522,-0.411330,10.427041,11.578663,october_level_plus_monthly_change
+227300,Euro Truck Simulator 2,control,raw,2026-12-15,10.992042,10.550224,-0.441818,10.416232,11.567853,october_level_plus_monthly_change
 230410,Warframe,control,adjusted,2026-11-17,11.286903,11.292718,0.005815,10.999962,11.573845,daily_model
 230410,Warframe,control,adjusted,2026-11-18,11.219333,11.200102,-0.019231,10.934484,11.504181,daily_model
 230410,Warframe,control,adjusted,2026-11-19,11.177699,11.150231,-0.027468,10.896907,11.458490,daily_model
@@ -350,7 +373,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 230410,Warframe,control,adjusted,2026-12-10,11.238987,11.881854,0.642867,10.657358,11.820615,october_level_plus_monthly_change
 230410,Warframe,control,adjusted,2026-12-11,11.227369,11.698396,0.471027,10.645740,11.808998,october_level_plus_monthly_change
 230410,Warframe,control,adjusted,2026-12-12,11.187010,11.573918,0.386908,10.605381,11.768639,october_level_plus_monthly_change
-230410,Warframe,control,raw,2026-11-16,11.210400,11.173417,-0.036983,10.943279,11.477522,daily_model
+230410,Warframe,control,adjusted,2026-12-13,11.179264,11.562137,0.382873,10.597636,11.760893,october_level_plus_monthly_change
+230410,Warframe,control,adjusted,2026-12-14,11.230103,11.577519,0.347416,10.648475,11.811732,october_level_plus_monthly_change
+230410,Warframe,control,adjusted,2026-12-15,11.192340,11.521816,0.329476,10.610711,11.773969,october_level_plus_monthly_change
 230410,Warframe,control,raw,2026-11-17,11.146272,11.177621,0.031349,10.892538,11.400007,daily_model
 230410,Warframe,control,raw,2026-11-18,11.126542,11.049890,-0.076652,10.874109,11.378976,daily_model
 230410,Warframe,control,raw,2026-11-19,11.065607,10.989217,-0.076390,10.816237,11.314976,daily_model
@@ -377,7 +402,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 230410,Warframe,control,raw,2026-12-10,11.433839,11.737516,0.303677,10.851913,12.015764,october_level_plus_monthly_change
 230410,Warframe,control,raw,2026-12-11,11.503134,11.606725,0.103591,10.921209,12.085059,october_level_plus_monthly_change
 230410,Warframe,control,raw,2026-12-12,11.563607,11.625236,0.061629,10.981682,12.145533,october_level_plus_monthly_change
-236390,War Thunder,control,adjusted,2026-11-16,11.300806,11.300568,-0.000238,11.108612,11.493000,daily_model
+230410,Warframe,control,raw,2026-12-13,11.550627,11.599947,0.049320,10.968702,12.132552,october_level_plus_monthly_change
+230410,Warframe,control,raw,2026-12-14,11.440569,11.451869,0.011300,10.858644,12.022494,october_level_plus_monthly_change
+230410,Warframe,control,raw,2026-12-15,11.378304,11.390181,0.011877,10.796379,11.960229,october_level_plus_monthly_change
 236390,War Thunder,control,adjusted,2026-11-17,11.347777,11.363486,0.015709,11.152033,11.543521,daily_model
 236390,War Thunder,control,adjusted,2026-11-18,11.480184,11.340077,-0.140107,11.279706,11.680662,daily_model
 236390,War Thunder,control,adjusted,2026-11-19,11.452577,11.349675,-0.102902,11.249892,11.655261,daily_model
@@ -404,7 +431,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 236390,War Thunder,control,adjusted,2026-12-10,11.371901,11.333541,-0.038360,10.878842,11.864960,october_level_plus_monthly_change
 236390,War Thunder,control,adjusted,2026-12-11,11.382469,11.344763,-0.037706,10.889410,11.875529,october_level_plus_monthly_change
 236390,War Thunder,control,adjusted,2026-12-12,11.381543,11.389410,0.007867,10.888483,11.874602,october_level_plus_monthly_change
-236390,War Thunder,control,raw,2026-11-16,11.193216,11.200896,0.007680,11.015472,11.370960,daily_model
+236390,War Thunder,control,adjusted,2026-12-13,11.351944,11.313499,-0.038445,10.858885,11.845003,october_level_plus_monthly_change
+236390,War Thunder,control,adjusted,2026-12-14,11.309130,11.231656,-0.077474,10.816071,11.802190,october_level_plus_monthly_change
+236390,War Thunder,control,adjusted,2026-12-15,11.329407,11.231236,-0.098171,10.836348,11.822467,october_level_plus_monthly_change
 236390,War Thunder,control,raw,2026-11-17,11.210062,11.250755,0.040693,11.030668,11.389456,daily_model
 236390,War Thunder,control,raw,2026-11-18,11.379200,11.188386,-0.190814,11.196806,11.561593,daily_model
 236390,War Thunder,control,raw,2026-11-19,11.331511,11.183880,-0.147631,11.145147,11.517876,daily_model
@@ -431,7 +460,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 236390,War Thunder,control,raw,2026-12-10,11.392308,11.225963,-0.166345,11.120945,11.663672,october_level_plus_monthly_change
 236390,War Thunder,control,raw,2026-12-11,11.482557,11.279037,-0.203520,11.211194,11.753921,october_level_plus_monthly_change
 236390,War Thunder,control,raw,2026-12-12,11.580272,11.457275,-0.122997,11.308909,11.851636,october_level_plus_monthly_change
-251570,7 Days to Die,control,adjusted,2026-11-16,10.221113,10.161933,-0.059180,10.148230,10.293996,daily_model
+236390,War Thunder,control,raw,2026-12-13,11.546653,11.371420,-0.175233,11.275289,11.818016,october_level_plus_monthly_change
+236390,War Thunder,control,raw,2026-12-14,11.348145,11.131519,-0.216626,11.076782,11.619509,october_level_plus_monthly_change
+236390,War Thunder,control,raw,2026-12-15,11.340696,11.122044,-0.218652,11.069332,11.612059,october_level_plus_monthly_change
 251570,7 Days to Die,control,adjusted,2026-11-17,10.228352,10.183694,-0.044658,10.155170,10.301534,daily_model
 251570,7 Days to Die,control,adjusted,2026-11-18,10.207096,10.198809,-0.008287,10.132808,10.281384,daily_model
 251570,7 Days to Die,control,adjusted,2026-11-19,10.179081,10.200601,0.021520,10.098745,10.259416,daily_model
@@ -458,7 +489,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 251570,7 Days to Die,control,adjusted,2026-12-10,10.384947,10.139999,-0.244948,9.640703,11.129191,october_level_plus_monthly_change
 251570,7 Days to Die,control,adjusted,2026-12-11,10.370654,10.143939,-0.226715,9.626410,11.114898,october_level_plus_monthly_change
 251570,7 Days to Die,control,adjusted,2026-12-12,10.487509,10.235214,-0.252295,9.743265,11.231753,october_level_plus_monthly_change
-251570,7 Days to Die,control,raw,2026-11-16,10.133130,10.085142,-0.047988,10.033577,10.232683,daily_model
+251570,7 Days to Die,control,adjusted,2026-12-13,10.546813,10.307860,-0.238953,9.802569,11.291057,october_level_plus_monthly_change
+251570,7 Days to Die,control,adjusted,2026-12-14,10.428811,10.195781,-0.233030,9.684567,11.173055,october_level_plus_monthly_change
+251570,7 Days to Die,control,adjusted,2026-12-15,10.440957,10.184841,-0.256116,9.696713,11.185201,october_level_plus_monthly_change
 251570,7 Days to Die,control,raw,2026-11-17,10.112451,10.096131,-0.016320,10.012802,10.212100,daily_model
 251570,7 Days to Die,control,raw,2026-11-18,10.136463,10.070145,-0.066318,10.036690,10.236236,daily_model
 251570,7 Days to Die,control,raw,2026-11-19,10.088389,10.058267,-0.030122,9.980696,10.196082,daily_model
@@ -485,7 +518,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 251570,7 Days to Die,control,raw,2026-12-10,10.570539,10.058352,-0.512187,9.877116,11.263963,october_level_plus_monthly_change
 251570,7 Days to Die,control,raw,2026-12-11,10.637308,10.104549,-0.532759,9.943884,11.330732,october_level_plus_monthly_change
 251570,7 Days to Die,control,raw,2026-12-12,10.846261,10.326825,-0.519436,10.152837,11.539685,october_level_plus_monthly_change
-252490,Rust,control,adjusted,2026-11-16,11.827833,11.618046,-0.209787,11.560144,12.095522,daily_model
+251570,7 Days to Die,control,raw,2026-12-13,10.896605,10.381273,-0.515332,10.203182,11.590029,october_level_plus_monthly_change
+251570,7 Days to Die,control,raw,2026-12-14,10.627087,10.112816,-0.514271,9.933663,11.320511,october_level_plus_monthly_change
+251570,7 Days to Die,control,raw,2026-12-15,10.611958,10.093405,-0.518553,9.918534,11.305382,october_level_plus_monthly_change
 252490,Rust,control,adjusted,2026-11-17,11.769161,11.630277,-0.138884,11.521641,12.016682,daily_model
 252490,Rust,control,adjusted,2026-11-18,11.709028,11.507310,-0.201718,11.472490,11.945565,daily_model
 252490,Rust,control,adjusted,2026-11-19,11.725448,11.681197,-0.044251,11.497841,11.953056,daily_model
@@ -512,7 +547,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 252490,Rust,control,adjusted,2026-12-10,11.870774,11.674830,-0.195944,11.477393,12.264155,october_level_plus_monthly_change
 252490,Rust,control,adjusted,2026-12-11,11.901100,11.776848,-0.124252,11.507719,12.294481,october_level_plus_monthly_change
 252490,Rust,control,adjusted,2026-12-12,11.813324,11.707685,-0.105639,11.419943,12.206704,october_level_plus_monthly_change
-252490,Rust,control,raw,2026-11-16,11.728021,11.537794,-0.190227,11.472024,11.984018,daily_model
+252490,Rust,control,adjusted,2026-12-13,11.733430,11.645914,-0.087516,11.340050,12.126811,october_level_plus_monthly_change
+252490,Rust,control,adjusted,2026-12-14,11.790737,11.677191,-0.113546,11.397356,12.184118,october_level_plus_monthly_change
+252490,Rust,control,adjusted,2026-12-15,11.737712,11.653888,-0.083824,11.344331,12.131093,october_level_plus_monthly_change
 252490,Rust,control,raw,2026-11-17,11.645093,11.539782,-0.105311,11.405517,11.884669,daily_model
 252490,Rust,control,raw,2026-11-18,11.632387,11.383386,-0.249001,11.404147,11.860627,daily_model
 252490,Rust,control,raw,2026-11-19,11.626281,11.534041,-0.092240,11.408831,11.843731,daily_model
@@ -539,7 +576,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 252490,Rust,control,raw,2026-12-10,11.909014,11.585348,-0.323666,11.622281,12.195748,october_level_plus_monthly_change
 252490,Rust,control,raw,2026-12-11,12.017923,11.724175,-0.293748,11.731190,12.304657,october_level_plus_monthly_change
 252490,Rust,control,raw,2026-12-12,12.033613,11.794926,-0.238687,11.746880,12.320347,october_level_plus_monthly_change
-304930,Unturned,control,adjusted,2026-11-16,9.922886,9.964377,0.041491,9.727076,10.118696,daily_model
+252490,Rust,control,raw,2026-12-13,11.952494,11.722424,-0.230070,11.665760,12.239227,october_level_plus_monthly_change
+252490,Rust,control,raw,2026-12-14,11.848544,11.589359,-0.259185,11.561811,12.135278,october_level_plus_monthly_change
+252490,Rust,control,raw,2026-12-15,11.771865,11.558272,-0.213593,11.485131,12.058598,october_level_plus_monthly_change
 304930,Unturned,control,adjusted,2026-11-17,9.936686,9.974780,0.038094,9.732683,10.140689,daily_model
 304930,Unturned,control,adjusted,2026-11-18,9.980357,10.022640,0.042283,9.771201,10.189514,daily_model
 304930,Unturned,control,adjusted,2026-11-19,9.978363,10.015197,0.036834,9.747680,10.209046,daily_model
@@ -566,7 +605,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 304930,Unturned,control,adjusted,2026-12-10,9.544166,9.799646,0.255480,8.832426,10.255905,october_level_plus_monthly_change
 304930,Unturned,control,adjusted,2026-12-11,9.464688,9.892058,0.427370,8.752949,10.176427,october_level_plus_monthly_change
 304930,Unturned,control,adjusted,2026-12-12,9.385894,9.800695,0.414801,8.674155,10.097634,october_level_plus_monthly_change
-304930,Unturned,control,raw,2026-11-16,9.814219,9.861310,0.047091,9.633288,9.995150,daily_model
+304930,Unturned,control,adjusted,2026-12-13,9.396940,9.850426,0.453486,8.685200,10.108679,october_level_plus_monthly_change
+304930,Unturned,control,adjusted,2026-12-14,9.433796,9.954244,0.520448,8.722057,10.145535,october_level_plus_monthly_change
+304930,Unturned,control,adjusted,2026-12-15,9.448044,10.065232,0.617188,8.736304,10.159783,october_level_plus_monthly_change
 304930,Unturned,control,raw,2026-11-17,9.799737,9.861571,0.061834,9.614050,9.985424,daily_model
 304930,Unturned,control,raw,2026-11-18,9.885069,9.866512,-0.018557,9.695389,10.074749,daily_model
 304930,Unturned,control,raw,2026-11-19,9.861571,9.845911,-0.015660,9.644442,10.078700,daily_model
@@ -593,7 +634,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 304930,Unturned,control,raw,2026-12-10,9.636795,9.699656,0.062861,9.059261,10.214329,october_level_plus_monthly_change
 304930,Unturned,control,raw,2026-12-11,9.642001,9.829410,0.187409,9.064467,10.219535,october_level_plus_monthly_change
 304930,Unturned,control,raw,2026-12-12,9.666175,9.879195,0.213020,9.088641,10.243709,october_level_plus_monthly_change
-359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-11-16,11.192614,11.220953,0.028339,11.060516,11.324712,daily_model
+304930,Unturned,control,raw,2026-12-13,9.670942,9.912001,0.241059,9.093408,10.248476,october_level_plus_monthly_change
+304930,Unturned,control,raw,2026-12-14,9.547678,9.847446,0.299768,8.970144,10.125212,october_level_plus_monthly_change
+304930,Unturned,control,raw,2026-12-15,9.534534,9.943189,0.408655,8.957000,10.112068,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-11-17,11.144139,11.161059,0.016920,11.009546,11.278733,daily_model
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-11-18,11.205174,11.201886,-0.003288,11.072814,11.337533,daily_model
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-11-19,11.143803,11.124287,-0.019516,11.010105,11.277502,daily_model
@@ -620,7 +663,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-10,11.129113,11.344132,0.215019,10.754308,11.503919,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-11,11.122074,11.324198,0.202124,10.747269,11.496879,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-12,11.137595,11.338751,0.201156,10.762789,11.512400,october_level_plus_monthly_change
-359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-11-16,11.100285,11.134954,0.034669,11.004647,11.195922,daily_model
+359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-13,11.216352,11.401228,0.184876,10.841547,11.591158,october_level_plus_monthly_change
+359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-14,11.217359,11.411310,0.193951,10.842554,11.592164,october_level_plus_monthly_change
+359550,Tom Clancy's Rainbow Six Siege,control,adjusted,2026-12-15,11.150284,11.361325,0.211041,10.775479,11.525089,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-11-17,11.026988,11.068823,0.041835,10.925067,11.128908,daily_model
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-11-18,11.128718,11.067123,-0.061595,11.027504,11.229931,daily_model
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-11-19,11.049142,10.980263,-0.068879,10.948067,11.150218,daily_model
@@ -647,7 +692,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-10,11.354426,11.245216,-0.109210,10.783918,11.924934,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-11,11.428046,11.268865,-0.159181,10.857538,11.998554,october_level_plus_monthly_change
 359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-12,11.541294,11.418681,-0.122613,10.970786,12.111802,october_level_plus_monthly_change
-381210,Dead by Daylight,control,adjusted,2026-11-16,10.908060,10.848399,-0.059661,10.702023,11.114096,daily_model
+359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-13,11.610012,11.463525,-0.146487,11.039504,12.180520,october_level_plus_monthly_change
+359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-14,11.452890,11.310442,-0.142448,10.882382,12.023398,october_level_plus_monthly_change
+359550,Tom Clancy's Rainbow Six Siege,control,raw,2026-12-15,11.362941,11.254155,-0.108786,10.792433,11.933449,october_level_plus_monthly_change
 381210,Dead by Daylight,control,adjusted,2026-11-17,10.954221,10.889819,-0.064402,10.749965,11.158478,daily_model
 381210,Dead by Daylight,control,adjusted,2026-11-18,10.931053,10.899900,-0.031153,10.728815,11.133290,daily_model
 381210,Dead by Daylight,control,adjusted,2026-11-19,10.893511,10.873030,-0.020481,10.692843,11.094179,daily_model
@@ -674,7 +721,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 381210,Dead by Daylight,control,adjusted,2026-12-10,10.971495,11.044881,0.073386,10.501011,11.441978,october_level_plus_monthly_change
 381210,Dead by Daylight,control,adjusted,2026-12-11,10.934923,10.987793,0.052870,10.464440,11.405406,october_level_plus_monthly_change
 381210,Dead by Daylight,control,adjusted,2026-12-12,10.948478,10.968032,0.019554,10.477995,11.418961,october_level_plus_monthly_change
-381210,Dead by Daylight,control,raw,2026-11-16,10.812854,10.764414,-0.048440,10.577469,11.048240,daily_model
+381210,Dead by Daylight,control,adjusted,2026-12-13,10.962270,10.968340,0.006070,10.491787,11.432754,october_level_plus_monthly_change
+381210,Dead by Daylight,control,adjusted,2026-12-14,10.981610,10.937382,-0.044228,10.511127,11.452093,october_level_plus_monthly_change
+381210,Dead by Daylight,control,adjusted,2026-12-15,11.077453,10.959506,-0.117947,10.606970,11.547937,october_level_plus_monthly_change
 381210,Dead by Daylight,control,raw,2026-11-17,10.828936,10.793968,-0.034968,10.597317,11.060556,daily_model
 381210,Dead by Daylight,control,raw,2026-11-18,10.851141,10.763229,-0.087912,10.621009,11.081274,daily_model
 381210,Dead by Daylight,control,raw,2026-11-19,10.794071,10.724280,-0.069791,10.563176,11.024965,daily_model
@@ -701,7 +750,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 381210,Dead by Daylight,control,raw,2026-12-10,10.951106,10.943906,-0.007200,10.491338,11.410874,october_level_plus_monthly_change
 381210,Dead by Daylight,control,raw,2026-12-11,10.996835,10.932464,-0.064371,10.537067,11.456602,october_level_plus_monthly_change
 381210,Dead by Daylight,control,raw,2026-12-12,11.108226,11.049874,-0.058352,10.648458,11.567994,october_level_plus_monthly_change
-4000,Garry's Mod,control,adjusted,2026-11-16,10.300047,10.298528,-0.001519,10.220878,10.379216,daily_model
+381210,Dead by Daylight,control,raw,2026-12-13,11.115587,11.036002,-0.079585,10.655820,11.575355,october_level_plus_monthly_change
+381210,Dead by Daylight,control,raw,2026-12-14,10.975780,10.844159,-0.131621,10.516012,11.435547,october_level_plus_monthly_change
+381210,Dead by Daylight,control,raw,2026-12-15,11.039699,10.855975,-0.183724,10.579931,11.499466,october_level_plus_monthly_change
 4000,Garry's Mod,control,adjusted,2026-11-17,10.318938,10.306557,-0.012381,10.239903,10.397973,daily_model
 4000,Garry's Mod,control,adjusted,2026-11-18,10.363016,10.318056,-0.044960,10.285534,10.440499,daily_model
 4000,Garry's Mod,control,adjusted,2026-11-19,10.277328,10.298908,0.021580,10.200456,10.354200,daily_model
@@ -728,7 +779,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 4000,Garry's Mod,control,adjusted,2026-12-10,10.304780,10.295371,-0.009409,10.098035,10.511524,october_level_plus_monthly_change
 4000,Garry's Mod,control,adjusted,2026-12-11,10.361551,10.357486,-0.004065,10.154806,10.568295,october_level_plus_monthly_change
 4000,Garry's Mod,control,adjusted,2026-12-12,10.423826,10.407287,-0.016539,10.217082,10.630571,october_level_plus_monthly_change
-4000,Garry's Mod,control,raw,2026-11-16,10.207695,10.214166,0.006471,10.146678,10.268712,daily_model
+4000,Garry's Mod,control,adjusted,2026-12-13,10.405073,10.373959,-0.031114,10.198328,10.611817,october_level_plus_monthly_change
+4000,Garry's Mod,control,adjusted,2026-12-14,10.334884,10.305362,-0.029522,10.128139,10.541629,october_level_plus_monthly_change
+4000,Garry's Mod,control,adjusted,2026-12-15,10.332146,10.330274,-0.001872,10.125401,10.538890,october_level_plus_monthly_change
 4000,Garry's Mod,control,raw,2026-11-17,10.198021,10.212185,0.014164,10.136996,10.259046,daily_model
 4000,Garry's Mod,control,raw,2026-11-18,10.283737,10.182785,-0.100952,10.223069,10.344406,daily_model
 4000,Garry's Mod,control,raw,2026-11-19,10.181195,10.151129,-0.030066,10.120679,10.241711,daily_model
@@ -755,7 +808,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 4000,Garry's Mod,control,raw,2026-12-10,10.379183,10.205110,-0.174073,10.203203,10.555163,october_level_plus_monthly_change
 4000,Garry's Mod,control,raw,2026-12-11,10.513068,10.306249,-0.206819,10.337088,10.689048,october_level_plus_monthly_change
 4000,Garry's Mod,control,raw,2026-12-12,10.670474,10.489356,-0.181118,10.494494,10.846454,october_level_plus_monthly_change
-413150,Stardew Valley,control,adjusted,2026-11-16,11.291799,11.285929,-0.005870,11.148368,11.435231,daily_model
+4000,Garry's Mod,control,raw,2026-12-13,10.647097,10.443717,-0.203380,10.471118,10.823077,october_level_plus_monthly_change
+4000,Garry's Mod,control,raw,2026-12-14,10.422736,10.216326,-0.206410,10.246756,10.598716,october_level_plus_monthly_change
+4000,Garry's Mod,control,raw,2026-12-15,10.393549,10.230775,-0.162774,10.217569,10.569529,october_level_plus_monthly_change
 413150,Stardew Valley,control,adjusted,2026-11-17,11.302506,11.297987,-0.004519,11.157883,11.447128,daily_model
 413150,Stardew Valley,control,adjusted,2026-11-18,11.262472,11.320491,0.058019,11.120537,11.404407,daily_model
 413150,Stardew Valley,control,adjusted,2026-11-19,11.246737,11.320108,0.073371,11.108006,11.385468,daily_model
@@ -782,7 +837,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 413150,Stardew Valley,control,adjusted,2026-12-10,11.369487,11.141499,-0.227988,10.576899,12.162076,october_level_plus_monthly_change
 413150,Stardew Valley,control,adjusted,2026-12-11,11.360177,11.096907,-0.263270,10.567589,12.152766,october_level_plus_monthly_change
 413150,Stardew Valley,control,adjusted,2026-12-12,11.390849,11.155729,-0.235120,10.598260,12.183437,october_level_plus_monthly_change
-413150,Stardew Valley,control,raw,2026-11-16,11.200992,11.203352,0.002360,11.020275,11.381709,daily_model
+413150,Stardew Valley,control,adjusted,2026-12-13,11.399404,11.150061,-0.249343,10.606815,12.191992,october_level_plus_monthly_change
+413150,Stardew Valley,control,adjusted,2026-12-14,11.395918,11.144545,-0.251373,10.603330,12.188507,october_level_plus_monthly_change
+413150,Stardew Valley,control,adjusted,2026-12-15,11.413701,11.135864,-0.277837,10.621112,12.206289,october_level_plus_monthly_change
 413150,Stardew Valley,control,raw,2026-11-17,11.183588,11.205177,0.021589,11.000545,11.366631,daily_model
 413150,Stardew Valley,control,raw,2026-11-18,11.189865,11.186170,-0.003695,11.008965,11.370765,daily_model
 413150,Stardew Valley,control,raw,2026-11-19,11.153389,11.172236,0.018847,10.975256,11.331523,daily_model
@@ -809,7 +866,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 413150,Stardew Valley,control,raw,2026-12-10,11.548558,11.060872,-0.487686,10.641233,12.455882,october_level_plus_monthly_change
 413150,Stardew Valley,control,raw,2026-12-11,11.620033,11.061233,-0.558800,10.712708,12.527357,october_level_plus_monthly_change
 413150,Stardew Valley,control,raw,2026-12-12,11.747590,11.252859,-0.494731,10.840266,12.654915,october_level_plus_monthly_change
-440,Team Fortress 2,control,adjusted,2026-11-16,11.857037,11.687710,-0.169327,11.676690,12.037384,daily_model
+413150,Stardew Valley,control,raw,2026-12-13,11.750005,11.233344,-0.516661,10.842681,12.657330,october_level_plus_monthly_change
+413150,Stardew Valley,control,raw,2026-12-14,11.588641,11.065528,-0.523113,10.681316,12.495965,october_level_plus_monthly_change
+413150,Stardew Valley,control,raw,2026-12-15,11.578835,11.048252,-0.530583,10.671511,12.486160,october_level_plus_monthly_change
 440,Team Fortress 2,control,adjusted,2026-11-17,11.675918,11.655279,-0.020639,11.493130,11.858706,daily_model
 440,Team Fortress 2,control,adjusted,2026-11-18,11.617038,11.694580,0.077542,11.415206,11.818870,daily_model
 440,Team Fortress 2,control,adjusted,2026-11-19,11.641179,11.734658,0.093479,11.442847,11.839510,daily_model
@@ -836,7 +895,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 440,Team Fortress 2,control,adjusted,2026-12-10,11.212564,11.805818,0.593254,10.733505,11.691623,october_level_plus_monthly_change
 440,Team Fortress 2,control,adjusted,2026-12-11,11.167067,11.742203,0.575136,10.688008,11.646127,october_level_plus_monthly_change
 440,Team Fortress 2,control,adjusted,2026-12-12,11.111964,11.665831,0.553867,10.632905,11.591023,october_level_plus_monthly_change
-440,Team Fortress 2,control,raw,2026-11-16,11.709216,11.557201,-0.152015,11.528451,11.889980,daily_model
+440,Team Fortress 2,control,adjusted,2026-12-13,11.089912,11.658647,0.568735,10.610853,11.568971,october_level_plus_monthly_change
+440,Team Fortress 2,control,adjusted,2026-12-14,11.164280,11.868839,0.704559,10.685221,11.643339,october_level_plus_monthly_change
+440,Team Fortress 2,control,adjusted,2026-12-15,11.128869,11.830662,0.701793,10.649810,11.607928,october_level_plus_monthly_change
 440,Team Fortress 2,control,raw,2026-11-17,11.510643,11.517007,0.006364,11.329100,11.692186,daily_model
 440,Team Fortress 2,control,raw,2026-11-18,11.499121,11.513865,0.014744,11.304719,11.693522,daily_model
 440,Team Fortress 2,control,raw,2026-11-19,11.500306,11.538145,0.037839,11.308125,11.692487,daily_model
@@ -863,7 +924,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 440,Team Fortress 2,control,raw,2026-12-10,11.491546,11.662672,0.171126,11.042385,11.940707,october_level_plus_monthly_change
 440,Team Fortress 2,control,raw,2026-12-11,11.528845,11.645067,0.116222,11.079684,11.978006,october_level_plus_monthly_change
 440,Team Fortress 2,control,raw,2026-12-12,11.575393,11.709010,0.133617,11.126232,12.024554,october_level_plus_monthly_change
-550,Left 4 Dead 2,control,adjusted,2026-11-16,10.485503,10.459030,-0.026473,10.151605,10.819402,daily_model
+440,Team Fortress 2,control,raw,2026-12-13,11.548901,11.688063,0.139162,11.099740,11.998062,october_level_plus_monthly_change
+440,Team Fortress 2,control,raw,2026-12-14,11.461065,11.723972,0.262907,11.011904,11.910226,october_level_plus_monthly_change
+440,Team Fortress 2,control,raw,2026-12-15,11.401022,11.678838,0.277816,10.951861,11.850182,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,adjusted,2026-11-17,10.398354,10.368556,-0.029798,10.065066,10.731642,daily_model
 550,Left 4 Dead 2,control,adjusted,2026-11-18,10.367451,10.413971,0.046520,10.033388,10.701514,daily_model
 550,Left 4 Dead 2,control,adjusted,2026-11-19,10.418499,10.404048,-0.014451,10.077221,10.759778,daily_model
@@ -890,7 +953,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 550,Left 4 Dead 2,control,adjusted,2026-12-10,10.508356,10.302727,-0.205629,10.020692,10.996020,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,adjusted,2026-12-11,10.558993,10.290484,-0.268509,10.071329,11.046656,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,adjusted,2026-12-12,10.591626,10.352147,-0.239479,10.103962,11.079289,october_level_plus_monthly_change
-550,Left 4 Dead 2,control,raw,2026-11-16,10.381800,10.364703,-0.017097,10.027140,10.736460,daily_model
+550,Left 4 Dead 2,control,adjusted,2026-12-13,10.575452,10.322685,-0.252767,10.087789,11.063116,october_level_plus_monthly_change
+550,Left 4 Dead 2,control,adjusted,2026-12-14,10.571788,10.366751,-0.205037,10.084124,11.059451,october_level_plus_monthly_change
+550,Left 4 Dead 2,control,adjusted,2026-12-15,10.507648,10.354150,-0.153498,10.019985,10.995312,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,raw,2026-11-17,10.271977,10.269692,-0.002285,9.917062,10.626893,daily_model
 550,Left 4 Dead 2,control,raw,2026-11-18,10.286877,10.272323,-0.014554,9.930811,10.642944,daily_model
 550,Left 4 Dead 2,control,raw,2026-11-19,10.313476,10.249380,-0.064096,9.954831,10.672121,daily_model
@@ -917,7 +982,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 550,Left 4 Dead 2,control,raw,2026-12-10,10.750315,10.211009,-0.539306,10.134539,11.366092,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,raw,2026-12-11,10.878407,10.241922,-0.636485,10.262631,11.494183,october_level_plus_monthly_change
 550,Left 4 Dead 2,control,raw,2026-12-12,11.007817,10.436231,-0.571586,10.392040,11.623593,october_level_plus_monthly_change
-570,Dota 2,control,adjusted,2026-11-16,13.562511,13.649142,0.086631,13.341570,13.783452,daily_model
+550,Left 4 Dead 2,control,raw,2026-12-13,10.986877,10.394243,-0.592634,10.371101,11.602654,october_level_plus_monthly_change
+550,Left 4 Dead 2,control,raw,2026-12-14,10.825344,10.273256,-0.552088,10.209567,11.441120,october_level_plus_monthly_change
+550,Left 4 Dead 2,control,raw,2026-12-15,10.738168,10.252276,-0.485892,10.122391,11.353944,october_level_plus_monthly_change
 570,Dota 2,control,adjusted,2026-11-17,13.593915,13.628051,0.034136,13.354119,13.833712,daily_model
 570,Dota 2,control,adjusted,2026-11-18,13.555624,13.636615,0.080991,13.300058,13.811189,daily_model
 570,Dota 2,control,adjusted,2026-11-19,13.600245,13.768106,0.167861,13.309555,13.890935,daily_model
@@ -944,7 +1011,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 570,Dota 2,control,adjusted,2026-12-10,13.531482,13.794282,0.262800,13.114501,13.948463,october_level_plus_monthly_change
 570,Dota 2,control,adjusted,2026-12-11,13.488459,13.746143,0.257684,13.071478,13.905441,october_level_plus_monthly_change
 570,Dota 2,control,adjusted,2026-12-12,13.463516,13.674155,0.210639,13.046535,13.880497,october_level_plus_monthly_change
-570,Dota 2,control,raw,2026-11-16,13.469612,13.559335,0.089723,13.263208,13.676015,daily_model
+570,Dota 2,control,adjusted,2026-12-13,13.496991,13.716727,0.219736,13.080009,13.913972,october_level_plus_monthly_change
+570,Dota 2,control,adjusted,2026-12-14,13.555110,13.739729,0.184619,13.138129,13.972091,october_level_plus_monthly_change
+570,Dota 2,control,adjusted,2026-12-15,13.591980,13.718516,0.126536,13.174999,14.008961,october_level_plus_monthly_change
 570,Dota 2,control,raw,2026-11-17,13.471756,13.529852,0.058096,13.242440,13.701072,daily_model
 570,Dota 2,control,raw,2026-11-18,13.479678,13.497680,0.018002,13.232564,13.726792,daily_model
 570,Dota 2,control,raw,2026-11-19,13.500206,13.608294,0.108088,13.225582,13.774831,daily_model
@@ -971,7 +1040,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 570,Dota 2,control,raw,2026-12-10,13.691240,13.690337,-0.000903,13.273162,14.109319,october_level_plus_monthly_change
 570,Dota 2,control,raw,2026-12-11,13.730876,13.687349,-0.043527,13.312797,14.148955,october_level_plus_monthly_change
 570,Dota 2,control,raw,2026-12-12,13.805908,13.755431,-0.050477,13.387830,14.223987,october_level_plus_monthly_change
-730,Counter-Strike 2,control,adjusted,2026-11-16,13.993611,13.994468,0.000857,13.864579,14.122642,daily_model
+570,Dota 2,control,raw,2026-12-13,13.831858,13.781476,-0.050382,13.413779,14.249937,october_level_plus_monthly_change
+570,Dota 2,control,raw,2026-12-14,13.728676,13.640595,-0.088081,13.310598,14.146755,october_level_plus_monthly_change
+570,Dota 2,control,raw,2026-12-15,13.736898,13.611482,-0.125416,13.318819,14.154977,october_level_plus_monthly_change
 730,Counter-Strike 2,control,adjusted,2026-11-17,14.014461,14.026960,0.012499,13.894085,14.134837,daily_model
 730,Counter-Strike 2,control,adjusted,2026-11-18,14.100721,14.162768,0.062047,13.988121,14.213321,daily_model
 730,Counter-Strike 2,control,adjusted,2026-11-19,14.039021,14.079961,0.040940,13.936192,14.141850,daily_model
@@ -998,7 +1069,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 730,Counter-Strike 2,control,adjusted,2026-12-10,14.001223,14.041227,0.040004,13.779420,14.223025,october_level_plus_monthly_change
 730,Counter-Strike 2,control,adjusted,2026-12-11,13.951086,13.965784,0.014698,13.729283,14.172889,october_level_plus_monthly_change
 730,Counter-Strike 2,control,adjusted,2026-12-12,13.908424,14.042291,0.133867,13.686621,14.130227,october_level_plus_monthly_change
-730,Counter-Strike 2,control,raw,2026-11-16,13.892303,13.901018,0.008715,13.773783,14.010823,daily_model
+730,Counter-Strike 2,control,adjusted,2026-12-13,13.919845,13.988796,0.068951,13.698043,14.141648,october_level_plus_monthly_change
+730,Counter-Strike 2,control,adjusted,2026-12-14,13.936187,14.066616,0.130429,13.714384,14.157990,october_level_plus_monthly_change
+730,Counter-Strike 2,control,adjusted,2026-12-15,13.980800,14.062642,0.081842,13.758997,14.202603,october_level_plus_monthly_change
 730,Counter-Strike 2,control,raw,2026-11-17,13.884480,13.922141,0.037661,13.775836,13.993123,daily_model
 730,Counter-Strike 2,control,raw,2026-11-18,14.010034,14.010144,0.000110,13.906967,14.113101,daily_model
 730,Counter-Strike 2,control,raw,2026-11-19,13.930147,13.918366,-0.011781,13.832651,14.027644,daily_model
@@ -1025,7 +1098,9 @@ unit,name,role,type,date,forecast_log,actual_log,gap_log,lo90,hi90,source
 730,Counter-Strike 2,control,raw,2026-12-10,14.084452,13.939105,-0.145347,13.891636,14.277267,october_level_plus_monthly_change
 730,Counter-Strike 2,control,raw,2026-12-11,14.117369,13.910329,-0.207040,13.924553,14.310184,october_level_plus_monthly_change
 730,Counter-Strike 2,control,raw,2026-12-12,14.175666,14.118657,-0.057009,13.982851,14.368482,october_level_plus_monthly_change
-GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-11-16,11.832081,11.856176,0.024095,11.755211,11.908950,daily_model
+730,Counter-Strike 2,control,raw,2026-12-13,14.180788,14.053972,-0.126816,13.987973,14.373604,october_level_plus_monthly_change
+730,Counter-Strike 2,control,raw,2026-12-14,14.038150,13.964864,-0.073286,13.845334,14.230965,october_level_plus_monthly_change
+730,Counter-Strike 2,control,raw,2026-12-15,14.053684,13.952032,-0.101652,13.860869,14.246500,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-11-17,11.860246,11.907022,0.046776,11.787569,11.932922,daily_model
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-11-18,11.850063,12.032163,0.182100,11.777728,11.922398,daily_model
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-11-19,11.809343,12.160507,0.351164,11.737369,11.881316,daily_model
@@ -1052,7 +1127,9 @@ GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-09,12.107141,12.153656,0.
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-10,12.112829,12.159308,0.046479,11.660594,12.565064,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-11,12.081427,12.140955,0.059528,11.629191,12.533662,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-12,12.069315,12.122052,0.052737,11.617080,12.521550,october_level_plus_monthly_change
-GTAV,GTA V (Legacy + Enhanced),target,raw,2026-11-16,11.733185,11.765185,0.032000,11.640778,11.825592,daily_model
+GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-13,12.091817,12.117457,0.025640,11.639582,12.544052,october_level_plus_monthly_change
+GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-14,12.096606,12.110276,0.013670,11.644371,12.548841,october_level_plus_monthly_change
+GTAV,GTA V (Legacy + Enhanced),target,adjusted,2026-12-15,12.096947,12.081614,-0.015333,11.644712,12.549182,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-11-17,11.733835,11.806468,0.072633,11.646512,11.821157,daily_model
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-11-18,11.767738,11.891348,0.123610,11.679517,11.855959,daily_model
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-11-19,11.705404,12.006121,0.300717,11.616818,11.793990,daily_model
@@ -1079,3 +1156,6 @@ GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-09,12.158807,12.083543,-0.0752
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-10,12.177420,12.062243,-0.115177,11.822658,12.532183,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-11,12.226286,12.086365,-0.139921,11.871524,12.581048,october_level_plus_monthly_change
 GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-12,12.312765,12.203534,-0.109231,11.958003,12.667527,october_level_plus_monthly_change
+GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-13,12.329601,12.184778,-0.144823,11.974839,12.684363,october_level_plus_monthly_change
+GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-14,12.176318,12.014991,-0.161327,11.821556,12.531080,october_level_plus_monthly_change
+GTAV,GTA V (Legacy + Enhanced),target,raw,2026-12-15,12.150059,11.977251,-0.172808,11.795297,12.504821,october_level_plus_monthly_change
