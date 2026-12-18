@@ -1,7 +1,7 @@
 app_id,name,role,date,peak_players,partial_day
 GTAV,GTA V (Legacy + Enhanced),target,2026-11-16,128693,0
-GTAV,GTA V (Legacy + Enhanced),target,2026-11-17,134117,1
-GTAV,GTA V (Legacy + Enhanced),target,2026-11-18,145998,0
+GTAV,GTA V (Legacy + Enhanced),target,2026-11-17,134117,0
+GTAV,GTA V (Legacy + Enhanced),target,2026-11-18,145998,1
 GTAV,GTA V (Legacy + Enhanced),target,2026-11-19,163754,0
 GTAV,GTA V (Legacy + Enhanced),target,2026-11-20,188550,0
 GTAV,GTA V (Legacy + Enhanced),target,2026-11-21,225008,0
@@ -30,10 +30,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-13,195786,0
 GTAV,GTA V (Legacy + Enhanced),target,2026-12-14,165213,0
 GTAV,GTA V (Legacy + Enhanced),target,2026-12-15,159094,0
 GTAV,GTA V (Legacy + Enhanced),target,2026-12-16,153579,0
-GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
+GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,0
+GTAV,GTA V (Legacy + Enhanced),target,2026-12-18,170438,1
 730,Counter-Strike 2,control,2026-11-16,1089270,0
-730,Counter-Strike 2,control,2026-11-17,1112523,1
-730,Counter-Strike 2,control,2026-11-18,1214865,0
+730,Counter-Strike 2,control,2026-11-17,1112523,0
+730,Counter-Strike 2,control,2026-11-18,1214865,1
 730,Counter-Strike 2,control,2026-11-19,1108331,0
 730,Counter-Strike 2,control,2026-11-20,1200344,0
 730,Counter-Strike 2,control,2026-11-21,1259590,0
@@ -62,10 +63,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 730,Counter-Strike 2,control,2026-12-14,1161083,0
 730,Counter-Strike 2,control,2026-12-15,1146279,0
 730,Counter-Strike 2,control,2026-12-16,1203617,0
-730,Counter-Strike 2,control,2026-12-17,1174254,1
+730,Counter-Strike 2,control,2026-12-17,1174254,0
+730,Counter-Strike 2,control,2026-12-18,1262456,1
 570,Dota 2,control,2026-11-16,774006,0
-570,Dota 2,control,2026-11-17,751519,1
-570,Dota 2,control,2026-11-18,727726,0
+570,Dota 2,control,2026-11-17,751519,0
+570,Dota 2,control,2026-11-18,727726,1
 570,Dota 2,control,2026-11-19,812844,0
 570,Dota 2,control,2026-11-20,818620,0
 570,Dota 2,control,2026-11-21,860324,0
@@ -94,10 +96,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 570,Dota 2,control,2026-12-14,839528,0
 570,Dota 2,control,2026-12-15,815439,0
 570,Dota 2,control,2026-12-16,787383,0
-570,Dota 2,control,2026-12-17,752074,1
+570,Dota 2,control,2026-12-17,769697,0
+570,Dota 2,control,2026-12-18,773177,1
 440,Team Fortress 2,control,2026-11-16,104527,0
-440,Team Fortress 2,control,2026-11-17,100409,1
-440,Team Fortress 2,control,2026-11-18,100094,0
+440,Team Fortress 2,control,2026-11-17,100409,0
+440,Team Fortress 2,control,2026-11-18,100094,1
 440,Team Fortress 2,control,2026-11-19,102554,0
 440,Team Fortress 2,control,2026-11-20,109816,0
 440,Team Fortress 2,control,2026-11-21,110433,0
@@ -126,10 +129,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 440,Team Fortress 2,control,2026-12-14,123497,0
 440,Team Fortress 2,control,2026-12-15,118047,0
 440,Team Fortress 2,control,2026-12-16,111601,0
-440,Team Fortress 2,control,2026-12-17,110747,1
+440,Team Fortress 2,control,2026-12-17,114994,0
+440,Team Fortress 2,control,2026-12-18,116670,1
 252490,Rust,control,2026-11-16,102518,0
-252490,Rust,control,2026-11-17,102722,1
-252490,Rust,control,2026-11-18,87850,0
+252490,Rust,control,2026-11-17,102722,0
+252490,Rust,control,2026-11-18,87850,1
 252490,Rust,control,2026-11-19,102134,0
 252490,Rust,control,2026-11-20,115771,0
 252490,Rust,control,2026-11-21,117901,0
@@ -158,10 +162,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 252490,Rust,control,2026-12-14,107943,0
 252490,Rust,control,2026-12-15,104639,0
 252490,Rust,control,2026-12-16,94370,0
-252490,Rust,control,2026-12-17,87995,1
+252490,Rust,control,2026-12-17,110969,0
+252490,Rust,control,2026-12-18,110725,1
 227300,Euro Truck Simulator 2,control,2026-11-16,75690,0
-227300,Euro Truck Simulator 2,control,2026-11-17,73072,1
-227300,Euro Truck Simulator 2,control,2026-11-18,65041,0
+227300,Euro Truck Simulator 2,control,2026-11-17,73072,0
+227300,Euro Truck Simulator 2,control,2026-11-18,65041,1
 227300,Euro Truck Simulator 2,control,2026-11-19,59906,0
 227300,Euro Truck Simulator 2,control,2026-11-20,64588,0
 227300,Euro Truck Simulator 2,control,2026-11-21,68464,0
@@ -190,10 +195,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 227300,Euro Truck Simulator 2,control,2026-12-14,39796,0
 227300,Euro Truck Simulator 2,control,2026-12-15,38186,0
 227300,Euro Truck Simulator 2,control,2026-12-16,39590,0
-227300,Euro Truck Simulator 2,control,2026-12-17,33650,1
+227300,Euro Truck Simulator 2,control,2026-12-17,39363,0
+227300,Euro Truck Simulator 2,control,2026-12-18,38500,1
 230410,Warframe,control,2026-11-16,71212,0
-230410,Warframe,control,2026-11-17,71512,1
-230410,Warframe,control,2026-11-18,62937,0
+230410,Warframe,control,2026-11-17,71512,0
+230410,Warframe,control,2026-11-18,62937,1
 230410,Warframe,control,2026-11-19,59232,0
 230410,Warframe,control,2026-11-20,63709,0
 230410,Warframe,control,2026-11-21,79207,0
@@ -222,10 +228,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 230410,Warframe,control,2026-12-14,94077,0
 230410,Warframe,control,2026-12-15,88449,0
 230410,Warframe,control,2026-12-16,87181,0
-230410,Warframe,control,2026-12-17,85065,1
+230410,Warframe,control,2026-12-17,85065,0
+230410,Warframe,control,2026-12-18,84701,1
 359550,Tom Clancy's Rainbow Six Siege,control,2026-11-16,68525,0
-359550,Tom Clancy's Rainbow Six Siege,control,2026-11-17,64140,1
-359550,Tom Clancy's Rainbow Six Siege,control,2026-11-18,64031,0
+359550,Tom Clancy's Rainbow Six Siege,control,2026-11-17,64140,0
+359550,Tom Clancy's Rainbow Six Siege,control,2026-11-18,64031,1
 359550,Tom Clancy's Rainbow Six Siege,control,2026-11-19,58704,0
 359550,Tom Clancy's Rainbow Six Siege,control,2026-11-20,60228,0
 359550,Tom Clancy's Rainbow Six Siege,control,2026-11-21,66904,0
@@ -254,10 +261,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 359550,Tom Clancy's Rainbow Six Siege,control,2026-12-14,81670,0
 359550,Tom Clancy's Rainbow Six Siege,control,2026-12-15,77200,0
 359550,Tom Clancy's Rainbow Six Siege,control,2026-12-16,80078,0
-359550,Tom Clancy's Rainbow Six Siege,control,2026-12-17,78186,1
+359550,Tom Clancy's Rainbow Six Siege,control,2026-12-17,78186,0
+359550,Tom Clancy's Rainbow Six Siege,control,2026-12-18,74767,1
 105600,Terraria,control,2026-11-16,32274,0
-105600,Terraria,control,2026-11-17,32916,1
-105600,Terraria,control,2026-11-18,31624,0
+105600,Terraria,control,2026-11-17,32916,0
+105600,Terraria,control,2026-11-18,31624,1
 105600,Terraria,control,2026-11-19,31313,0
 105600,Terraria,control,2026-11-20,34405,0
 105600,Terraria,control,2026-11-21,39425,0
@@ -286,10 +294,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 105600,Terraria,control,2026-12-14,31506,0
 105600,Terraria,control,2026-12-15,32063,0
 105600,Terraria,control,2026-12-16,30592,0
-105600,Terraria,control,2026-12-17,30795,1
+105600,Terraria,control,2026-12-17,30795,0
+105600,Terraria,control,2026-12-18,40280,1
 4000,Garry's Mod,control,2026-11-16,27287,0
-4000,Garry's Mod,control,2026-11-17,27233,1
-4000,Garry's Mod,control,2026-11-18,26444,0
+4000,Garry's Mod,control,2026-11-17,27233,0
+4000,Garry's Mod,control,2026-11-18,26444,1
 4000,Garry's Mod,control,2026-11-19,25620,0
 4000,Garry's Mod,control,2026-11-20,29484,0
 4000,Garry's Mod,control,2026-11-21,35331,0
@@ -318,10 +327,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 4000,Garry's Mod,control,2026-12-14,27346,0
 4000,Garry's Mod,control,2026-12-15,27744,0
 4000,Garry's Mod,control,2026-12-16,27151,0
-4000,Garry's Mod,control,2026-12-17,23084,1
+4000,Garry's Mod,control,2026-12-17,27648,0
+4000,Garry's Mod,control,2026-12-18,26284,1
 218620,PAYDAY 2,control,2026-11-16,15403,0
-218620,PAYDAY 2,control,2026-11-17,15152,1
-218620,PAYDAY 2,control,2026-11-18,14170,0
+218620,PAYDAY 2,control,2026-11-17,15152,0
+218620,PAYDAY 2,control,2026-11-18,14170,1
 218620,PAYDAY 2,control,2026-11-19,14462,0
 218620,PAYDAY 2,control,2026-11-20,14753,0
 218620,PAYDAY 2,control,2026-11-21,15586,0
@@ -350,10 +360,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 218620,PAYDAY 2,control,2026-12-14,15761,0
 218620,PAYDAY 2,control,2026-12-15,16880,0
 218620,PAYDAY 2,control,2026-12-16,8750,0
-218620,PAYDAY 2,control,2026-12-17,7285,1
+218620,PAYDAY 2,control,2026-12-17,7285,0
+218620,PAYDAY 2,control,2026-12-18,6784,1
 304930,Unturned,control,2026-11-16,19174,0
-304930,Unturned,control,2026-11-17,19179,1
-304930,Unturned,control,2026-11-18,19274,0
+304930,Unturned,control,2026-11-17,19179,0
+304930,Unturned,control,2026-11-18,19274,1
 304930,Unturned,control,2026-11-19,18881,0
 304930,Unturned,control,2026-11-20,18497,0
 304930,Unturned,control,2026-11-21,19232,0
@@ -382,10 +393,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 304930,Unturned,control,2026-12-14,18910,0
 304930,Unturned,control,2026-12-15,20810,0
 304930,Unturned,control,2026-12-16,16098,0
-304930,Unturned,control,2026-12-17,16548,1
+304930,Unturned,control,2026-12-17,16548,0
+304930,Unturned,control,2026-12-18,16455,1
 251570,7 Days to Die,control,2026-11-16,23984,0
-251570,7 Days to Die,control,2026-11-17,24249,1
-251570,7 Days to Die,control,2026-11-18,23627,0
+251570,7 Days to Die,control,2026-11-17,24249,0
+251570,7 Days to Die,control,2026-11-18,23627,1
 251570,7 Days to Die,control,2026-11-19,23348,0
 251570,7 Days to Die,control,2026-11-20,25068,0
 251570,7 Days to Die,control,2026-11-21,30712,0
@@ -414,10 +426,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 251570,7 Days to Die,control,2026-12-14,24657,0
 251570,7 Days to Die,control,2026-12-15,24183,0
 251570,7 Days to Die,control,2026-12-16,23380,0
-251570,7 Days to Die,control,2026-12-17,23522,1
+251570,7 Days to Die,control,2026-12-17,23522,0
+251570,7 Days to Die,control,2026-12-18,24625,1
 413150,Stardew Valley,control,2026-11-16,73376,0
-413150,Stardew Valley,control,2026-11-17,73510,1
-413150,Stardew Valley,control,2026-11-18,72126,0
+413150,Stardew Valley,control,2026-11-17,73510,0
+413150,Stardew Valley,control,2026-11-18,72126,1
 413150,Stardew Valley,control,2026-11-19,71128,0
 413150,Stardew Valley,control,2026-11-20,75579,0
 413150,Stardew Valley,control,2026-11-21,85001,0
@@ -446,10 +459,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 413150,Stardew Valley,control,2026-12-14,63929,0
 413150,Stardew Valley,control,2026-12-15,62834,0
 413150,Stardew Valley,control,2026-12-16,60994,0
-413150,Stardew Valley,control,2026-12-17,60277,1
+413150,Stardew Valley,control,2026-12-17,60277,0
+413150,Stardew Valley,control,2026-12-18,89103,1
 236390,War Thunder,control,2026-11-16,73196,0
-236390,War Thunder,control,2026-11-17,76938,1
-236390,War Thunder,control,2026-11-18,72286,0
+236390,War Thunder,control,2026-11-17,76938,0
+236390,War Thunder,control,2026-11-18,72286,1
 236390,War Thunder,control,2026-11-19,71961,0
 236390,War Thunder,control,2026-11-20,79343,0
 236390,War Thunder,control,2026-11-21,88410,0
@@ -478,10 +492,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 236390,War Thunder,control,2026-12-14,68290,0
 236390,War Thunder,control,2026-12-15,67646,0
 236390,War Thunder,control,2026-12-16,86305,0
-236390,War Thunder,control,2026-12-17,97046,1
+236390,War Thunder,control,2026-12-17,97046,0
+236390,War Thunder,control,2026-12-18,113669,1
 221100,DayZ,control,2026-11-16,45475,0
-221100,DayZ,control,2026-11-17,44909,1
-221100,DayZ,control,2026-11-18,41529,0
+221100,DayZ,control,2026-11-17,44909,0
+221100,DayZ,control,2026-11-18,41529,1
 221100,DayZ,control,2026-11-19,40015,0
 221100,DayZ,control,2026-11-20,42982,0
 221100,DayZ,control,2026-11-21,46509,0
@@ -510,10 +525,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 221100,DayZ,control,2026-12-14,45676,0
 221100,DayZ,control,2026-12-15,43728,0
 221100,DayZ,control,2026-12-16,42625,0
-221100,DayZ,control,2026-12-17,34254,1
+221100,DayZ,control,2026-12-17,42079,0
+221100,DayZ,control,2026-12-18,32610,1
 107410,Arma 3,control,2026-11-16,6787,0
-107410,Arma 3,control,2026-11-17,6688,1
-107410,Arma 3,control,2026-11-18,6491,0
+107410,Arma 3,control,2026-11-17,6688,0
+107410,Arma 3,control,2026-11-18,6491,1
 107410,Arma 3,control,2026-11-19,6254,0
 107410,Arma 3,control,2026-11-20,8426,0
 107410,Arma 3,control,2026-11-21,11058,0
@@ -542,10 +558,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 107410,Arma 3,control,2026-12-14,6442,0
 107410,Arma 3,control,2026-12-15,6550,0
 107410,Arma 3,control,2026-12-16,6347,0
-107410,Arma 3,control,2026-12-17,4978,1
+107410,Arma 3,control,2026-12-17,6355,0
+107410,Arma 3,control,2026-12-18,5473,1
 381210,Dead by Daylight,control,2026-11-16,47307,0
-381210,Dead by Daylight,control,2026-11-17,48726,1
-381210,Dead by Daylight,control,2026-11-18,47251,0
+381210,Dead by Daylight,control,2026-11-17,48726,0
+381210,Dead by Daylight,control,2026-11-18,47251,1
 381210,Dead by Daylight,control,2026-11-19,45446,0
 381210,Dead by Daylight,control,2026-11-20,49210,0
 381210,Dead by Daylight,control,2026-11-21,54617,0
@@ -574,10 +591,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 381210,Dead by Daylight,control,2026-12-14,51234,0
 381210,Dead by Daylight,control,2026-12-15,51843,0
 381210,Dead by Daylight,control,2026-12-16,50153,0
-381210,Dead by Daylight,control,2026-12-17,48826,1
+381210,Dead by Daylight,control,2026-12-17,48826,0
+381210,Dead by Daylight,control,2026-12-18,50940,1
 550,Left 4 Dead 2,control,2026-11-16,31720,0
-550,Left 4 Dead 2,control,2026-11-17,28845,1
-550,Left 4 Dead 2,control,2026-11-18,28921,0
+550,Left 4 Dead 2,control,2026-11-17,28845,0
+550,Left 4 Dead 2,control,2026-11-18,28921,1
 550,Left 4 Dead 2,control,2026-11-19,28265,0
 550,Left 4 Dead 2,control,2026-11-20,34069,0
 550,Left 4 Dead 2,control,2026-11-21,38002,0
@@ -606,10 +624,11 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 550,Left 4 Dead 2,control,2026-12-14,28948,0
 550,Left 4 Dead 2,control,2026-12-15,28347,0
 550,Left 4 Dead 2,control,2026-12-16,27608,0
-550,Left 4 Dead 2,control,2026-12-17,26763,1
+550,Left 4 Dead 2,control,2026-12-17,26763,0
+550,Left 4 Dead 2,control,2026-12-18,47608,1
 1174180,Red Dead Redemption 2,sibling,2026-11-16,32890,0
-1174180,Red Dead Redemption 2,sibling,2026-11-17,33543,1
-1174180,Red Dead Redemption 2,sibling,2026-11-18,33585,0
+1174180,Red Dead Redemption 2,sibling,2026-11-17,33543,0
+1174180,Red Dead Redemption 2,sibling,2026-11-18,33585,1
 1174180,Red Dead Redemption 2,sibling,2026-11-19,39392,0
 1174180,Red Dead Redemption 2,sibling,2026-11-20,48052,0
 1174180,Red Dead Redemption 2,sibling,2026-11-21,61422,0
@@ -638,4 +657,5 @@ GTAV,GTA V (Legacy + Enhanced),target,2026-12-17,161946,1
 1174180,Red Dead Redemption 2,sibling,2026-12-14,61685,0
 1174180,Red Dead Redemption 2,sibling,2026-12-15,59034,0
 1174180,Red Dead Redemption 2,sibling,2026-12-16,56168,0
-1174180,Red Dead Redemption 2,sibling,2026-12-17,54226,1
+1174180,Red Dead Redemption 2,sibling,2026-12-17,54226,0
+1174180,Red Dead Redemption 2,sibling,2026-12-18,58692,1
